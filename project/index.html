@@ -2,6 +2,7 @@
 layout: default
 title: Project
 ---
+{% include project-tabs.html %}
 <div class="page-head"><div class="wrap">
   <p class="kicker">The project</p>
   <h1>Decoding faba bean yield stability</h1>
@@ -191,4 +192,5 @@ title: Project
   <div class="facts"><div><b>3</b>cameras</div><div><b>11 min</b>of video</div><div><b>20 / 20</b>plants rebuilt</div></div>
   <figure><img class="frame" src="{{ '/assets/img/gallery.jpg' | relative_url }}" width="1500" height="1200" loading="lazy" alt="Gallery of twenty faba bean plants reconstructed in 3D">
   <figcaption class="cap">All 20 plants from one recording session, at the same scale. Field images, flowers and pods come next. Built with COLMAP, SAM 3 and Gaussian Wrapping.</figcaption></figure>
+  <p style="margin-top:24px"><a class="btn" href="{{ '/project/example/' | relative_url }}">Watch one plant grow in 3D</a></p>
 </div></section>

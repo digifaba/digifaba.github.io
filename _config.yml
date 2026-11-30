@@ -7,3 +7,4 @@ nav:
   - { title: Publications, url: /publications/ }
   - { title: News & events, url: /news/ }
   - { title: Contact, url: /contact/ }
+exclude: [tools]

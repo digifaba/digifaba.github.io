@@ -1,0 +1,96 @@
+{
+ "plants": [
+  {
+   "id": "P226",
+   "code": "P226T2LYNXIMGWW",
+   "acquisition": "daily",
+   "days": [
+    {
+     "date": "2026-10-26",
+     "mesh": "P226/meshes/20261026.glb",
+     "height": 0.8059788942337036,
+     "videos": {
+      "Low": "P226/videos/20261026_Low.mp4",
+      "Medium": "P226/videos/20261026_Medium.mp4",
+      "High": "P226/videos/20261026_High.mp4"
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "mesh": "P226/meshes/20261027.glb",
+     "height": 0.8989351987838745
+    },
+    {
+     "date": "2026-10-28",
+     "mesh": "P226/meshes/20261028.glb",
+     "height": 0.9221919775009155
+    },
+    {
+     "date": "2026-10-29",
+     "mesh": "P226/meshes/20261029.glb",
+     "height": 1.0422245264053345
+    },
+    {
+     "date": "2026-10-30",
+     "mesh": "P226/meshes/20261030.glb",
+     "height": 1.0898851156234741
+    },
+    {
+     "date": "2026-11-02",
+     "mesh": "P226/meshes/20261102.glb",
+     "height": 1.3205313682556152
+    },
+    {
+     "date": "2026-11-03",
+     "mesh": "P226/meshes/20261103.glb",
+     "height": 1.3910905122756958
+    },
+    {
+     "date": "2026-11-04",
+     "mesh": "P226/meshes/20261104.glb",
+     "height": 1.4491575956344604
+    },
+    {
+     "date": "2026-11-05",
+     "mesh": "P226/meshes/20261105.glb",
+     "height": 1.5571749210357666
+    },
+    {
+     "date": "2026-11-06",
+     "mesh": "P226/meshes/20261106.glb",
+     "height": 1.613122820854187
+    },
+    {
+     "date": "2026-11-07",
+     "mesh": "P226/meshes/20261107.glb",
+     "height": 1.6524139642715454
+    },
+    {
+     "date": "2026-11-08",
+     "mesh": "P226/meshes/20261108.glb",
+     "height": 1.721030592918396
+    },
+    {
+     "date": "2026-11-09",
+     "mesh": "P226/meshes/20261109.glb",
+     "height": 1.767234206199646
+    },
+    {
+     "date": "2026-11-10",
+     "mesh": "P226/meshes/20261110.glb",
+     "height": 1.8162397146224976
+    },
+    {
+     "date": "2026-11-11",
+     "mesh": "P226/meshes/20261111.glb",
+     "height": 1.9319446086883545,
+     "videos": {
+      "Low": "P226/videos/20261111_Low.mp4",
+      "Medium": "P226/videos/20261111_Medium.mp4",
+      "High": "P226/videos/20261111_High.mp4"
+     }
+    }
+   ]
+  }
+ ]
+}

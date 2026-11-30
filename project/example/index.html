@@ -1,0 +1,46 @@
+---
+layout: default
+title: Example analysis
+---
+{% include project-tabs.html %}
+<div class="page-head"><div class="wrap">
+  <p class="kicker">Example analysis</p>
+  <h1>Watch one plant grow</h1>
+  <p class="lead">Pick a plant, then move through the days. Every model is rebuilt from three videos.</p>
+</div></div>
+
+<section style="padding-top:24px"><div class="wrap">
+  <div class="picker">
+    <div class="seg" role="group" aria-label="Acquisition">
+      <button type="button" data-acq="daily" aria-pressed="true">Daily</button>
+      <button type="button" data-acq="weekly" aria-pressed="false">Weekly</button>
+    </div>
+    <div class="plant-list" id="plant-list" aria-live="polite"></div>
+  </div>
+
+  <div class="viewer" id="viewer" data-base="{{ '/assets/plants/' | relative_url }}" hidden>
+    <div class="panel" data-role="first">
+      <div class="panel-head"><b>First</b><span class="date"></span></div>
+      <div class="stage"><canvas></canvas><video muted loop playsinline controls preload="none" hidden></video><span class="msg">Loading…</span></div>
+      <div class="views" role="group" aria-label="View of the first day"></div>
+    </div>
+    <div class="panel mid" data-role="mid">
+      <div class="panel-head"><b>Selected</b><span class="date"></span></div>
+      <div class="stage"><canvas></canvas><span class="msg">Loading…</span></div>
+      <div class="timeline">
+        <button type="button" class="play" aria-label="Play growth">▶</button>
+        <div class="track"><input type="range" min="0" max="0" value="0" aria-label="Date"><div class="ticks" aria-hidden="true"></div></div>
+      </div>
+    </div>
+    <div class="panel" data-role="last">
+      <div class="panel-head"><b>Last</b><span class="date"></span></div>
+      <div class="stage"><canvas></canvas><video muted loop playsinline controls preload="none" hidden></video><span class="msg">Loading…</span></div>
+      <div class="views" role="group" aria-label="View of the last day"></div>
+    </div>
+  </div>
+  <p class="cap" id="viewer-cap" hidden>Drag to turn, scroll or pinch to zoom. The three models turn together and share one scale. Models are simplified for the web; videos are cropped around the plant.</p>
+  <noscript><p>This page needs JavaScript to show the 3D models.</p></noscript>
+</div></section>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="{{ '/assets/example.js' | relative_url }}"></script>
