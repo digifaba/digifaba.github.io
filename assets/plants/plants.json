@@ -1,6 +1,98 @@
 {
  "plants": [
   {
+   "id": "P225",
+   "code": "P225T1LYNXIMGD",
+   "acquisition": "daily",
+   "days": [
+    {
+     "date": "2026-10-26",
+     "mesh": "P225/meshes/20261026.glb",
+     "height": 0.588113009929657,
+     "videos": {
+      "Low": "P225/videos/20261026_Low.mp4",
+      "Medium": "P225/videos/20261026_Medium.mp4",
+      "High": "P225/videos/20261026_High.mp4"
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "mesh": "P225/meshes/20261027.glb",
+     "height": 0.6292400360107422
+    },
+    {
+     "date": "2026-10-28",
+     "mesh": "P225/meshes/20261028.glb",
+     "height": 0.6553811430931091
+    },
+    {
+     "date": "2026-10-29",
+     "mesh": "P225/meshes/20261029.glb",
+     "height": 0.7398868799209595
+    },
+    {
+     "date": "2026-10-30",
+     "mesh": "P225/meshes/20261030.glb",
+     "height": 0.7861119508743286
+    },
+    {
+     "date": "2026-11-02",
+     "mesh": "P225/meshes/20261102.glb",
+     "height": 0.9600912928581238
+    },
+    {
+     "date": "2026-11-03",
+     "mesh": "P225/meshes/20261103.glb",
+     "height": 1.0412594079971313
+    },
+    {
+     "date": "2026-11-04",
+     "mesh": "P225/meshes/20261104.glb",
+     "height": 1.0713484287261963
+    },
+    {
+     "date": "2026-11-05",
+     "mesh": "P225/meshes/20261105.glb",
+     "height": 1.121949553489685
+    },
+    {
+     "date": "2026-11-06",
+     "mesh": "P225/meshes/20261106.glb",
+     "height": 1.1847507953643799
+    },
+    {
+     "date": "2026-11-07",
+     "mesh": "P225/meshes/20261107.glb",
+     "height": 1.2176434993743896
+    },
+    {
+     "date": "2026-11-08",
+     "mesh": "P225/meshes/20261108.glb",
+     "height": 1.2735267877578735
+    },
+    {
+     "date": "2026-11-09",
+     "mesh": "P225/meshes/20261109.glb",
+     "height": 1.3852405548095703
+    },
+    {
+     "date": "2026-11-10",
+     "mesh": "P225/meshes/20261110.glb",
+     "height": 1.4233896732330322
+    },
+    {
+     "date": "2026-11-11",
+     "mesh": "P225/meshes/20261111.glb",
+     "height": 1.4793401956558228,
+     "videos": {
+      "Low": "P225/videos/20261111_Low.mp4",
+      "Medium": "P225/videos/20261111_Medium.mp4",
+      "High": "P225/videos/20261111_High.mp4"
+     }
+    }
+   ]
+  },
+  {
    "id": "P226",
    "code": "P226T2LYNXIMGWW",
    "acquisition": "daily",
@@ -88,6 +180,188 @@
       "Low": "P226/videos/20261111_Low.mp4",
       "Medium": "P226/videos/20261111_Medium.mp4",
       "High": "P226/videos/20261111_High.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "P227",
+   "code": "P227T3LYNXIMGWW",
+   "acquisition": "daily",
+   "days": [
+    {
+     "date": "2026-10-26",
+     "mesh": "P227/meshes/20261026.glb",
+     "height": 0.9475919604301453,
+     "videos": {
+      "Low": "P227/videos/20261026_Low.mp4",
+      "Medium": "P227/videos/20261026_Medium.mp4"
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "mesh": "P227/meshes/20261027.glb",
+     "height": 0.9896423816680908
+    },
+    {
+     "date": "2026-10-28",
+     "mesh": "P227/meshes/20261028.glb",
+     "height": 1.079766035079956
+    },
+    {
+     "date": "2026-10-29",
+     "mesh": "P227/meshes/20261029.glb",
+     "height": 1.1608281135559082
+    },
+    {
+     "date": "2026-10-30",
+     "mesh": "P227/meshes/20261030.glb",
+     "height": 1.2217868566513062
+    },
+    {
+     "date": "2026-11-02",
+     "mesh": "P227/meshes/20261102.glb",
+     "height": 1.3938113451004028
+    },
+    {
+     "date": "2026-11-03",
+     "mesh": "P227/meshes/20261103.glb",
+     "height": 1.5413988828659058
+    },
+    {
+     "date": "2026-11-04",
+     "mesh": "P227/meshes/20261104.glb",
+     "height": 1.5827758312225342
+    },
+    {
+     "date": "2026-11-05",
+     "mesh": "P227/meshes/20261105.glb",
+     "height": 1.7061024904251099
+    },
+    {
+     "date": "2026-11-06",
+     "mesh": "P227/meshes/20261106.glb",
+     "height": 1.7623682022094727
+    },
+    {
+     "date": "2026-11-07",
+     "mesh": "P227/meshes/20261107.glb",
+     "height": 1.7838125228881836
+    },
+    {
+     "date": "2026-11-08",
+     "mesh": "P227/meshes/20261108.glb",
+     "height": 1.8379658460617065
+    },
+    {
+     "date": "2026-11-09",
+     "mesh": "P227/meshes/20261109.glb",
+     "height": 1.9621949195861816
+    },
+    {
+     "date": "2026-11-10",
+     "mesh": "P227/meshes/20261110.glb",
+     "height": 2.0198111534118652
+    },
+    {
+     "date": "2026-11-11",
+     "mesh": "P227/meshes/20261111.glb",
+     "height": 2.05954647064209,
+     "videos": {
+      "Low": "P227/videos/20261111_Low.mp4",
+      "Medium": "P227/videos/20261111_Medium.mp4",
+      "High": "P227/videos/20261111_High.mp4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "P228",
+   "code": "P228T3DORTEIMGD",
+   "acquisition": "daily",
+   "days": [
+    {
+     "date": "2026-10-26",
+     "mesh": "P228/meshes/20261026.glb",
+     "height": 0.8740102648735046,
+     "videos": {
+      "Low": "P228/videos/20261026_Low.mp4",
+      "Medium": "P228/videos/20261026_Medium.mp4"
+     }
+    },
+    {
+     "date": "2026-10-27",
+     "mesh": "P228/meshes/20261027.glb",
+     "height": 1.010270595550537
+    },
+    {
+     "date": "2026-10-28",
+     "mesh": "P228/meshes/20261028.glb",
+     "height": 1.012285828590393
+    },
+    {
+     "date": "2026-10-29",
+     "mesh": "P228/meshes/20261029.glb",
+     "height": 1.0749348402023315
+    },
+    {
+     "date": "2026-10-30",
+     "mesh": "P228/meshes/20261030.glb",
+     "height": 1.2301840782165527
+    },
+    {
+     "date": "2026-11-02",
+     "mesh": "P228/meshes/20261102.glb",
+     "height": 1.4782086610794067
+    },
+    {
+     "date": "2026-11-03",
+     "mesh": "P228/meshes/20261103.glb",
+     "height": 1.6586875915527344
+    },
+    {
+     "date": "2026-11-04",
+     "mesh": "P228/meshes/20261104.glb",
+     "height": 1.7470479011535645
+    },
+    {
+     "date": "2026-11-05",
+     "mesh": "P228/meshes/20261105.glb",
+     "height": 1.795379638671875
+    },
+    {
+     "date": "2026-11-06",
+     "mesh": "P228/meshes/20261106.glb",
+     "height": 1.8403980731964111
+    },
+    {
+     "date": "2026-11-07",
+     "mesh": "P228/meshes/20261107.glb",
+     "height": 1.8973610401153564
+    },
+    {
+     "date": "2026-11-08",
+     "mesh": "P228/meshes/20261108.glb",
+     "height": 2.0483908653259277
+    },
+    {
+     "date": "2026-11-09",
+     "mesh": "P228/meshes/20261109.glb",
+     "height": 2.101574420928955
+    },
+    {
+     "date": "2026-11-10",
+     "mesh": "P228/meshes/20261110.glb",
+     "height": 2.1171278953552246
+    },
+    {
+     "date": "2026-11-11",
+     "mesh": "P228/meshes/20261111.glb",
+     "height": 2.259403705596924,
+     "videos": {
+      "Low": "P228/videos/20261111_Low.mp4",
+      "Medium": "P228/videos/20261111_Medium.mp4",
+      "High": "P228/videos/20261111_High.mp4"
      }
     }
    ]

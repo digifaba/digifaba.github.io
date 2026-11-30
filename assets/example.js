@@ -218,7 +218,7 @@ function renderList(plants, acq) {
     b.className = 'plant';
     b.dataset.id = p.id;
     b.setAttribute('aria-pressed', plant && plant.id === p.id);
-    b.innerHTML = `<b>${p.id}</b><span>${p.days.length} dates · ${fmt(p.days[0].date)} – ${fmt(p.days[p.days.length - 1].date)}</span>`;
+    b.innerHTML = `<b>${p.id}</b><span class="code">${p.code || ''}</span><span>${p.days.length} dates · ${fmt(p.days[0].date)} – ${fmt(p.days[p.days.length - 1].date)}</span>`;
     b.addEventListener('click', () => openPlant(p));
     listEl.append(b);
   }
@@ -238,4 +238,8 @@ function renderList(plants, acq) {
   renderList(plants, acq);
   const start = fromHash || plants.find((p) => p.acquisition === acq);
   if (start) openPlant(start);
+  addEventListener('hashchange', () => {
+    const p = plants.find((x) => '#' + x.id === location.hash);
+    if (p && p !== plant) { renderList(plants, p.acquisition); openPlant(p); }
+  });
 })();

@@ -12,8 +12,12 @@ and the plant's entry in assets/plants/plants.json (replaced if the id already e
 
 Videos are cropped around the plant to keep the files small and bystanders out of frame.
 Check the result before publishing: people walking behind the plant can still be in view.
-P226 was cut by hand afterwards to remove recognisable bystanders: 20261026_Low without
-15.0-17.6 s, and 20261111_Low and 20261111_Medium without their first 2.4 s.
+Clips cut by hand afterwards to remove recognisable bystanders (times in the clip as cut so far):
+  P226  20261026_Low 15.0-17.6 s; 20261111_Low and _Medium first 2.4 s
+  P225  20261026_Low 16.4-24.6 s; 20261111_Low 16.4-21.6 s; 20261111_Medium 17.4-20.6 s
+  P227  20261026_Low 6.4-10.6 s; 20261111_Low 0-1.8 s and from 27.4 s, then 0-1.5 s;
+        20261111_Medium 0-1.4 s and from 26.4 s
+  P228  20261026_Low 4.4-7.6 s, then 3.4-4.8 s; 20261111_Low and _Medium from 23.4 s
 
 Usage (NJF conda env, which has pymeshlab and trimesh; ffmpeg on PATH):
     python tools/prepare_plant.py C:/path/P226T2LYNXIMGWW --id P226 --acquisition daily
