@@ -152,11 +152,11 @@ svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:10px 14px}
 .panel-head b{font-family:var(--serif);font-size:1.1rem}
 .panel-head .date{font-size:.88rem;color:#b9cbb9}
-.stage{position:relative;height:clamp(340px,62vh,560px);background:#0f1f15}
+.stage{position:relative;height:clamp(340px,62vh,560px);background:#eef1e8}
 .stage canvas,.stage video{position:absolute;inset:0;width:100%;height:100%;display:block}
 .stage video{object-fit:contain;background:#000}
 .stage [hidden]{display:none}
-.stage .msg{position:absolute;inset:auto 0 45%;text-align:center;color:#b9cbb9;font-size:.9rem;pointer-events:none}
+.stage .msg{position:absolute;inset:auto 0 45%;text-align:center;color:#5c6b5c;font-size:.9rem;pointer-events:none}
 .views{display:flex;flex-wrap:wrap;gap:4px;padding:8px}
 .views[hidden]{display:none}
 .views button{color:#c9d8c8;padding:5px 12px;font-size:.88rem}

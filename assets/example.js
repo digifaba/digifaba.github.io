@@ -52,7 +52,7 @@ class View {
     const canvas = panel.querySelector('canvas');
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
     this.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    this.renderer.setClearColor(0x0f1f15);
+    this.renderer.setClearColor(0xeef1e8);
     this.scene = new THREE.Scene();
     this.camera = new THREE.PerspectiveCamera(30, 1, 0.01, 100);
     this.scene.add(new THREE.HemisphereLight(0xffffff, 0x5a6a5a, 3.4));
